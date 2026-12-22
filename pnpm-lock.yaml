@@ -208,7 +208,7 @@ importers:
         version: 9.20.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mui/system@9.6.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@socialgouv/matomo-next':
         specifier: ^1.13.1
-        version: 1.14.2(next@16.5.3(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 1.15.1(next@16.5.3(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -950,9 +950,9 @@ packages:
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
 
-  '@socialgouv/matomo-next@1.14.2':
-    resolution: {integrity: sha512-K7blGIQdkV9+ihxxtR/ABxeMsTTet/MiIluPW7BMkBBmoTOhWKzIfxzjc1MrLvZHC5aInCLeuNdW8hRMi4jkog==}
-    engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
+  '@socialgouv/matomo-next@1.15.1':
+    resolution: {integrity: sha512-bbVXNV+rq0nK2DXPcnGGJITGWFwHKG1pZ12BUhBiW/wn/d58IWjKKAh4KlFtwVT9RpD4bzlh7Bg1X1LjsAKAfA==}
+    engines: {node: '>=18'}
     peerDependencies:
       next: '>= 13.0.0'
       react: '>= 18.0.0'
@@ -3091,7 +3091,7 @@ snapshots:
 
   '@rtsao/scc@1.1.0': {}
 
-  '@socialgouv/matomo-next@1.14.2(next@16.5.3(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@socialgouv/matomo-next@1.15.1(next@16.5.3(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       next: 16.5.3(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
